@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers, Research & Learning Opportunities | Neuro Physiotherapy Specialist</title>
+<meta name="description" content="Explore career opportunities, research collaborations, mentorship programs, and internships with Neuro Physiotherapy Specialist. Join a team advancing neurological science and patient care.">
+<meta name="keywords" content="neuro physiotherapy careers, research collaboration, mentorship program, physiotherapy internship, neurological science jobs, BPT MPT PhD opportunities">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Neuro Physiotherapy Specialist">
+<meta property="og:title" content="Careers, Research & Learning Opportunities">
+<meta property="og:description" content="Advance your career in neuro physiotherapy through research, mentorship, and collaborative opportunities.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="opportunities.html">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; }
+body { line-height: 1.6; color: #333; background: #f8f9fa; scroll-behavior: smooth; }
+
+/* Navbar */
+.navbar { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); padding: 15px 5%; position: sticky; top: 0; box-shadow: 0 2px 15px rgba(0,0,0,0.08); z-index: 100; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-size: 1.6rem; font-weight: 800; color: #2c3e50; letter-spacing: -0.5px; }
+.logo span { color: #3498db; }
+.nav-links { display: flex; gap: 30px; list-style: none; }
+.nav-links a { text-decoration: none; color: #333; font-weight: 600; transition: 0.3s; font-size: 0.95rem; }
+.nav-links a:hover { color: #3498db; }
+.back-link { background: #3498db; color: white !important; padding: 8px 18px; border-radius: 25px; font-size: 0.9rem !important; }
+.back-link:hover { background: #2980b9; color: white !important; }
+
+/* Hamburger */
+.hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; padding: 8px; border-radius: 5px; }
+.hamburger span { width: 28px; height: 3px; background: #2c3e50; border-radius: 3px; transition: all 0.3s ease; }
+.hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(8px, 8px); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(7px, -7px); }
+
+/* Hero */
+.hero { background: linear-gradient(135deg, #1a252f 0%, #2c3e50 50%, #3498db 100%); color: white; padding: 90px 5%; text-align: center; position: relative; overflow: hidden; }
+.hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="0.5"/></svg>'); opacity: 0.5; }
+.hero-content { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+.hero h1 { font-size: 2.8rem; margin-bottom: 20px; text-shadow: 2px 2px 8px rgba(0,0,0,0.3); font-weight: 800; }
+.hero p { font-size: 1.2rem; margin-bottom: 30px; opacity: 0.95; line-height: 1.8; }
+.hero-badges { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; margin-top: 25px; }
+.badge { background: rgba(255,255,255,0.15); padding: 8px 18px; border-radius: 25px; font-size: 0.9rem; backdrop-filter: blur(5px); border: 1px solid rgba(255,255,255,0.2); }
+
+/* Sections */
+section { padding: 80px 5%; }
+.section-title { text-align: center; font-size: 2.4rem; color: #2c3e50; margin-bottom: 15px; font-weight: 800; }
+.section-subtitle { text-align: center; color: #666; margin-bottom: 60px; font-size: 1.15rem; max-width: 750px; margin-left: auto; margin-right: auto; }
+
+/* Opportunities Grid */
+.opportunities-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+.opportunity-card { background: white; padding: 35px 28px; border-radius: 16px; box-shadow: 0 5px 20px rgba(0,0,0,0.06); transition: all 0.4s ease; border-top: 5px solid #3498db; position: relative; overflow: hidden; }
+.opportunity-card:hover { transform: translateY(-10px); box-shadow: 0 15px 40px rgba(0,0,0,0.12); }
+.opportunity-card.employment { border-top-color: #27ae60; }
+.opportunity-card.research { border-top-color: #9b59b6; }
+.opportunity-card.mentorship { border-top-color: #e67e22; }
+.opportunity-card.internship { border-top-color: #e74c3c; }
+.opportunity-icon { font-size: 3rem; margin-bottom: 15px; display: block; }
+.opportunity-card h3 { color: #2c3e50; margin-bottom: 12px; font-size: 1.35rem; font-weight: 700; }
+.opportunity-card p { color: #666; line-height: 1.7; font-size: 0.95rem; margin-bottom: 15px; }
+.opportunity-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 15px; }
+.tag { background: #e3f2fd; color: #2c3e50; padding: 5px 12px; border-radius: 15px; font-size: 0.8rem; font-weight: 600; }
+.card-btn { display: inline-block; margin-top: 18px; padding: 10px 22px; background: #3498db; color: white; text-decoration: none; border-radius: 25px; font-weight: 700; font-size: 0.95rem; transition: 0.3s; }
+.card-btn:hover { background: #2980b9; transform: translateY(-2px); }
+
+/* Why Join Us */
+.why-join { background: linear-gradient(135deg, #f8f9fa 0%, #e3f2fd 100%); }
+.benefits-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px; max-width: 1100px; margin: 0 auto; }
+.benefit { background: white; padding: 25px; border-radius: 12px; text-align: center; box-shadow: 0 3px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+.benefit:hover { transform: translateY(-5px); box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
+.benefit-icon { font-size: 2.5rem; margin-bottom: 12px; }
+.benefit h4 { color: #2c3e50; margin-bottom: 8px; font-size: 1.1rem; font-weight: 700; }
+.benefit p { color: #666; font-size: 0.9rem; }
+
+/* Application Form */
+.application { background: linear-gradient(to bottom, #f8f9fa, #ffffff); }
+.application-container { max-width: 750px; margin: 0 auto; background: white; padding: 45px; border-radius: 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.08); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 700; color: #2c3e50; font-size: 0.95rem; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 13px; border: 2px solid #e8ecf1; border-radius: 10px; font-size: 1rem; transition: all 0.3s ease; background: #fafbfc; font-family: inherit; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: #3498db; background: white; box-shadow: 0 0 0 4px rgba(52, 152, 219, 0.1); }
+.form-group textarea { resize: vertical; min-height: 100px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+/* Math Puzzle */
+.math-puzzle-box { background: linear-gradient(135deg, #e3f2fd, #f8f9fa); border: 2px solid #3498db; border-radius: 12px; padding: 22px; margin-bottom: 22px; text-align: center; }
+.math-question { font-size: 1.4rem; font-weight: 800; color: #2c3e50; margin-bottom: 12px; }
+.math-input-wrapper { display: flex; justify-content: center; align-items: center; gap: 12px; flex-wrap: wrap; }
+.math-input { width: 110px; padding: 10px; font-size: 1.2rem; font-weight: 700; text-align: center; border: 2px solid #3498db; border-radius: 10px; }
+.math-refresh-btn { padding: 10px 18px; background: #3498db; color: white; border: none; border-radius: 10px; font-size: 0.95rem; font-weight: 700; cursor: pointer; }
+.math-error { color: #e74c3c; font-size: 0.9rem; margin-top: 10px; font-weight: 600; display: none; }
+
+/* Consent */
+.consent-box { background: #f8f9fa; border: 1px solid #e8ecf1; border-radius: 10px; padding: 20px; margin-bottom: 22px; }
+.consent-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; cursor: pointer; }
+.consent-item:last-child { margin-bottom: 0; }
+.consent-item input[type="checkbox"] { width: 18px; height: 18px; margin-top: 3px; accent-color: #3498db; cursor: pointer; flex-shrink: 0; }
+.consent-item span { font-size: 0.9rem; color: #444; line-height: 1.5; }
+.consent-item strong { color: #2c3e50; }
+.mandatory-star { color: #e74c3c; font-weight: bold; margin-left: 3px; }
+
+.submit-btn { width: 100%; padding: 15px; background: linear-gradient(135deg, #25D366, #128C7E); color: white; border: none; border-radius: 10px; font-size: 1.1rem; font-weight: 800; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3); margin-top: 10px; }
+.submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4); }
+
+/* Privacy Notice */
+.privacy-notice { background: #fff3cd; border-left: 4px solid #ffc107; padding: 18px; border-radius: 8px; margin: 30px auto; max-width: 750px; }
+.privacy-notice h4 { color: #856404; margin-bottom: 8px; font-size: 1rem; }
+.privacy-notice p { color: #856404; font-size: 0.9rem; line-height: 1.6; }
+
+/* Footer */
+footer { background: #1a252f; color: white; padding: 45px 5% 20px; text-align: center; }
+footer h3 { margin-bottom: 15px; font-size: 1.4rem; }
+.footer-info { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin: 20px 0; }
+.footer-info div { display: flex; align-items: center; gap: 8px; font-size: 0.95rem; opacity: 0.9; }
+
+/* WhatsApp Float */
+.whatsapp-float { position: fixed; bottom: 30px; right: 30px; background: #25D366; color: white; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; text-decoration: none; box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4); z-index: 999; animation: pulse 2s infinite; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(37,211,102,0.7); } 70% { box-shadow: 0 0 0 20px rgba(37,211,102,0); } 100% { box-shadow: 0 0 0 0 rgba(37,211,102,0); } }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hamburger { display: flex; }
+  .nav-links { 
+    display: none; 
+    position: absolute; 
+    top: 100%; 
+    left: 0; 
+    right: 0; 
+    background: white; 
+    flex-direction: column; 
+    padding: 20px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  .nav-links.active { display: flex; }
+  .nav-links li { width: 100%; border-bottom: 1px solid #f0f0f0; }
+  .nav-links a { display: block; padding: 15px 10px; }
+  .hero h1 { font-size: 2rem; }
+  .hero p { font-size: 1rem; }
+  .form-row { grid-template-columns: 1fr; }
+  .application-container { padding: 25px 18px; }
+  .section-title { font-size: 1.8rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">Neuro<span>Physio</span></div>
+  <div class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#opportunities">Opportunities</a></li>
+    <li><a href="#why-join">Why Join Us</a></li>
+    <li><a href="#apply">Apply Now</a></li>
+    <li><a href="index.html" class="back-link">← Main Site</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>🎓 Careers, Research & Learning Opportunities</h1>
+    <p>Join a dedicated team advancing neurological science through evidence-based practice, mentorship, and meaningful collaboration. Whether you're a student, researcher, or professional — discover your path with us.</p>
+    <div class="hero-badges">
+      <div class="badge">🔒 Secure & Private</div>
+      <div class="badge">⚖️ Ethical Practices</div>
+      <div class="badge">📚 Evidence-Based</div>
+      <div class="badge">🤝 Collaborative Growth</div>
+    </div>
+  </div>
+</section>
+
+<!-- Opportunities -->
+<section id="opportunities">
+  <h2 class="section-title">Explore Opportunities</h2>
+  <p class="section-subtitle">Structured pathways for every stage of your professional journey in neuro physiotherapy</p>
+  
+  <div class="opportunities-grid">
+    <div class="opportunity-card employment">
+      <div class="opportunity-icon">💼</div>
+      <h3>Employment Opportunities</h3>
+      <p>Full-time and part-time positions for qualified Physiotherapy Specialists. Work alongside experienced professionals in a patient-centered, research-driven environment.</p>
+      <div class="opportunity-tags">
+        <span class="tag">Full-Time</span>
+        <span class="tag">Part-Time</span>
+        <span class="tag">BPT/MPT</span>
+      </div>
+      <a href="#apply" class="card-btn" onclick="setOpportunityType('Employment')">Apply Now →</a>
+    </div>
+    
+    <div class="opportunity-card research">
+      <div class="opportunity-icon">🔬</div>
+      <h3>Research Collaborations</h3>
+      <p>Partner on cutting-edge research projects exploring innovative Physiotherapy Functional Medicine techniques. Ideal for academics, PhD scholars, and research institutions.</p>
+      <div class="opportunity-tags">
+        <span class="tag">PhD Scholars</span>
+        <span class="tag">Academics</span>
+        <span class="tag">Publications</span>
+      </div>
+      <a href="#apply" class="card-btn" onclick="setOpportunityType('Research Collaboration')">Collaborate →</a>
+    </div>
+    
+    <div class="opportunity-card mentorship">
+      <div class="opportunity-icon">🎓</div>
+      <h3>Mentorship Program</h3>
+      <p>Structured mentorship for BPT, MPT, and PhD scholars. Receive clinical supervision, career guidance, and post-doctoral direction from experienced specialists.</p>
+      <div class="opportunity-tags">
+        <span class="tag">BPT/MPT/PhD</span>
+        <span class="tag">Post-Doctoral</span>
+        <span class="tag">Career Guidance</span>
+      </div>
+      <a href="#apply" class="card-btn" onclick="setOpportunityType('Mentorship Program')">Join Program →</a>
+    </div>
+    
+    <div class="opportunity-card internship">
+      <div class="opportunity-icon">🏫</div>
+      <h3>Internships & Training</h3>
+      <p>Hands-on clinical internships and CME workshops for students and young professionals. Gain real-world experience in neuro physiotherapy and functional medicine.</p>
+      <div class="opportunity-tags">
+        <span class="tag">Students</span>
+        <span class="tag">Hands-On</span>
+        <span class="tag">CME Programs</span>
+      </div>
+      <a href="#apply" class="card-btn" onclick="setOpportunityType('Internship/Training')">Enroll →</a>
+    </div>
+  </div>
+</section>
+
+<!-- Why Join Us -->
+<section class="why-join" id="why-join">
+  <h2 class="section-title">Why Collaborate With Us?</h2>
+  <p class="section-subtitle">A professional environment built on ethics, evidence, and excellence</p>
+  
+  <div class="benefits-grid">
+    <div class="benefit">
+      <div class="benefit-icon">🔬</div>
+      <h4>Evidence-Based Practice</h4>
+      <p>Work with the latest research-backed techniques in neuro physiotherapy.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🤝</div>
+      <h4>Expert Mentorship</h4>
+      <p>Learn from a specialist with 10+ years and 500+ patients treated.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">📚</div>
+      <h4>Publication Support</h4>
+      <p>Opportunities to contribute to peer-reviewed journals and case studies.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">⚖️</div>
+      <h4>Ethical Environment</h4>
+      <p>Strict adherence to legal, ethical, and privacy standards in all work.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🌱</div>
+      <h4>Career Growth</h4>
+      <p>Structured pathways from student to specialist to researcher.</p>
+    </div>
+    <div class="benefit">
+      <div class="benefit-icon">🔒</div>
+      <h4>Data Privacy</h4>
+      <p>Your information is protected under strict confidentiality protocols.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy Notice -->
+<div class="privacy-notice">
+  <h4>🔒 Privacy & Data Protection Commitment</h4>
+  <p>All applications and personal data shared through this page are handled with strict confidentiality. Your information is used solely for opportunity evaluation purposes and is never shared with third parties without your explicit consent. We comply with applicable data protection regulations and ethical research standards.</p>
+</div>
+
+<!-- Application Form -->
+<section class="application" id="apply">
+  <h2 class="section-title">Submit Your Application</h2>
+  <p class="section-subtitle">Fill the form below and we'll contact you on WhatsApp within 24 hours</p>
+  
+  <div class="application-container">
+    <form id="applicationForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" id="fullName" required placeholder="Your full name">
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" id="email" required placeholder="your@email.com">
+        </div>
+      </div>
+      
+      <div class="form-row">
+        <div class="form-group">
+          <label>Phone Number *</label>
+          <input type="tel" id="phone" required placeholder="10-digit mobile" pattern="[0-9]{10}">
+        </div>
+        <div class="form-group">
+          <label>City *</label>
+          <input type="text" id="city" required placeholder="Your city">
+        </div>
+      </div>
+      
+      <div class="form-group">
+        <label>Opportunity Type *</label>
+        <select id="opportunityType" required>
+          <option value="">Select opportunity</option>
+          <option value="Employment">Employment Opportunity</option>
+          <option value="Research Collaboration">Research Collaboration</option>
+          <option value="Mentorship Program">Mentorship Program</option>
+          <option value="Internship/Training">Internship / Training</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label>Current Qualification *</label>
+        <select id="qualification" required>
+          <option value="">Select qualification</option>
+          <option>BPT Student</option>
+          <option>BPT Graduate</option>
+          <option>MPT Student</option>
+          <option>MPT Graduate</option>
+          <option>PhD Scholar</option>
+          <option>Post-Doctoral</option>
+          <option>Practicing Physiotherapist</option>
+          <option>Academic/Researcher</option>
+          <option>Other</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label>Current Institution / Organization</label>
+        <input type="text" id="institution" placeholder="University, college, or workplace">
+      </div>
+      
+      <div class="form-group">
+        <label>Years of Experience</label>
+        <select id="experience">
+          <option value="">Select experience</option>
+          <option>Fresher / Student</option>
+          <option>Less than 1 year</option>
+          <option>1-3 years</option>
+          <option>3-5 years</option>
+          <option>5-10 years</option>
+          <option>More than 10 years</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label>Area of Interest / Specialization</label>
+        <select id="interest">
+          <option value="">Select area</option>
+          <option>Stroke Rehabilitation</option>
+          <option>Spinal Cord Injury</option>
+          <option>Parkinson's Disease</option>
+          <option>NeuroSports Performance</option>
+          <option>Pediatric Neuro</option>
+          <option>Research & Publications</option>
+          <option>Clinical Teaching</option>
+          <option>Other</option>
+        </select>
+      </div>
+      
+      <div class="form-group">
+        <label>Brief Statement of Purpose *</label>
+        <textarea id="purpose" required placeholder="Tell us about your goals, what you're looking for, and how you'd like to contribute or grow..."></textarea>
+      </div>
+      
+      <div class="form-group">
+        <label>LinkedIn / Research Profile (Optional)</label>
+        <input type="url" id="profile" placeholder="https://linkedin.com/in/yourprofile">
+      </div>
+
+      <!-- Math Puzzle -->
+      <div class="math-puzzle-box">
+        <p style="font-weight: 700; color: #2c3e50; margin-bottom: 10px;">🔒 Security Verification</p>
+        <p id="math-question" class="math-question"></p>
+        <div class="math-input-wrapper">
+          <input type="number" id="math-answer" class="math-input" required placeholder="Answer">
+          <button type="button" onclick="generateMathPuzzle()" class="math-refresh-btn">🔄 New</button>
+        </div>
+        <p id="math-error" class="math-error">⚠️ Incorrect answer. Please try again.</p>
+      </div>
+
+      <!-- Consent -->
+      <div class="consent-box">
+        <div class="consent-item">
+          <input type="checkbox" id="accuracyConsent" required>
+          <span>I confirm that all information provided is accurate and truthful.<span class="mandatory-star">*</span></span>
+        </div>
+        <div class="consent-item">
+          <input type="checkbox" id="privacyConsent" required>
+          <span>I understand my data will be handled with strict confidentiality and used only for opportunity evaluation.<span class="mandatory-star">*</span></span>
+        </div>
+        <div class="consent-item">
+          <input type="checkbox" id="dataRetentionConsent" required>
+          <span>I acknowledge this application is not valid for medicolegal purposes.<span class="mandatory-star">*</span></span>
+        </div>
+        <div class="consent-item">
+          <input type="checkbox" id="researchDataConsent">
+          <span>I voluntarily consent to my anonymized profile being considered for future research or academic collaborations. (Optional)</span>
+        </div>
+      </div>
+      
+      <button type="submit" class="submit-btn">📱 Send Application via WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <h3>NeuroPhysio - Opportunities Portal</h3>
+  <div class="footer-info">
+    <div>📞 +91 94604 78368</div>
+    <div>💬 WhatsApp Available</div>
+    <div>🕐 Mon-Sat: 9 AM - 8 PM</div>
+  </div>
+  <p style="margin-top:20px; opacity:0.7; font-size: 0.85rem;">© 2026 NeuroPhysio. All rights reserved. | Secure • Ethical • Private</p>
+  <p style="margin-top:10px; opacity:0.6; font-size: 0.8rem;"><a href="index.html" style="color: #3498db; text-decoration: none;">← Return to Main Website</a></p>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919460478368?text=Hello%20Dr.%20I%20am%20interested%20in%20opportunities" class="whatsapp-float" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<script>
+const WHATSAPP_NUMBER = "919460478368";
+
+// Hamburger Menu
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  navLinks.classList.toggle('active');
+});
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('active');
+    navLinks.classList.remove('active');
+  });
+});
+
+// Set opportunity type from card click
+function setOpportunityType(type) {
+  setTimeout(() => {
+    document.getElementById('opportunityType').value = type;
+  }, 500);
+}
+
+// Math Puzzle
+let mathAnswer = 0;
+function generateMathPuzzle() {
+  const operators = ['+', '-'];
+  const operator = operators[Math.floor(Math.random() * operators.length)];
+  const num1 = Math.floor(Math.random() * 15) + 5;
+  const num2 = Math.floor(Math.random() * 10) + 1;
+  
+  if (operator === '-' && num2 > num1) {
+    mathAnswer = num1 + num2;
+    document.getElementById('math-question').textContent = `What is ${num1} + ${num2}?`;
+  } else {
+    mathAnswer = eval(`${num1} ${operator} ${num2}`);
+    document.getElementById('math-question').textContent = `What is ${num1} ${operator} ${num2}?`;
+  }
+  document.getElementById('math-answer').value = '';
+  document.getElementById('math-error').style.display = 'none';
+}
+generateMathPuzzle();
+
+// Form Submit
+document.getElementById('applicationForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  
+  const userAnswer = parseInt(document.getElementById('math-answer').value);
+  if (userAnswer !== mathAnswer) {
+    document.getElementById('math-error').style.display = 'block';
+    generateMathPuzzle();
+    document.getElementById('math-answer').focus();
+    return;
+  }
+  
+  // Gather data
+  const fullName = document.getElementById('fullName').value;
+  const email = document.getElementById('email').value;
+  const phone = document.getElementById('phone').value;
+  const city = document.getElementById('city').value;
+  const opportunityType = document.getElementById('opportunityType').value;
+  const qualification = document.getElementById('qualification').value;
+  const institution = document.getElementById('institution').value || 'Not specified';
+  const experience = document.getElementById('experience').value || 'Not specified';
+  const interest = document.getElementById('interest').value || 'Not specified';
+  const purpose = document.getElementById('purpose').value;
+  const profile = document.getElementById('profile').value || 'Not provided';
+  
+  // Consents
+  const accuracyConsent = document.getElementById('accuracyConsent').checked ? "✅" : "❌";
+  const privacyConsent = document.getElementById('privacyConsent').checked ? "✅" : "❌";
+  const dataRetentionConsent = document.getElementById('dataRetentionConsent').checked ? "✅" : "❌";
+  const researchDataConsent = document.getElementById('researchDataConsent').checked ? "✅ Opted-in" : "❌ No";
+  
+  const whatsappMessage = `*🎓 New Opportunity Application*%0A%0A*Personal Details:*%0A• Name: ${fullName}%0A• Email: ${email}%0A• Phone: ${phone}%0A• City: ${city}%0A%0A*Professional Profile:*%0A• Opportunity: ${opportunityType}%0A• Qualification: ${qualification}%0A• Institution: ${institution}%0A• Experience: ${experience}%0A• Interest Area: ${interest}%0A• Profile Link: ${profile}%0A%0A*Statement of Purpose:*%0A${purpose}%0A%0A*Consents & Compliance:*%0A• Accuracy: ${accuracyConsent}%0A• Privacy: ${privacyConsent}%0A• Medicolegal Disclaimer: ${dataRetentionConsent}%0A• Research Data: ${researchDataConsent}%0A%0APlease review my application.`;
+  
+  const whatsappURL = `https://wa.me/${WHATSAPP_NUMBER}?text=${whatsappMessage}`;
+  window.open(whatsappURL, '_blank');
+});
+</script>
+
+</body>
+</html>
